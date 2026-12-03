@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Файлы</string>
+    <string name="pick_name">Выбор файла</string>
+    <string name="text_name">Просмотр текста</string>
+</resources>
