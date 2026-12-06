@@ -6,6 +6,8 @@ KeyFiles для кнопочного телефона **Ctyon CT07**: Android 6.
 > Это отдельный репозиторий проекта [Ctyon CT07](https://github.com/karpfish2/ct07): остальные приложения,
 > деблоатер и документация — в главном репозитории.
 
+<img src="docs/screenshot.png" width="240" alt="KeyFiles на CT07">
+
 ## Возможности и управление
 
 Около 8 МБ PSS на экране против 12 МБ у стокового `com.mediatek.filemanager` (замер в одинаковом состоянии).
